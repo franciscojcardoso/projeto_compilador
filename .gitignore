@@ -1,0 +1,14 @@
+# IDE and build output
+.idea/
+*.iml
+LinguagemPF/build/
+LinguagemPF/dist/
+LinguagemPF/nbproject/private/
+*.class
+
+
+
+
+
+
+
